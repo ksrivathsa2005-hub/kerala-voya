@@ -1,0 +1,8 @@
+{
+  "name": "Kerala Voyage: Emerald Trails",
+  "description": "A high-end, responsive travel dashboard for a curated Kerala journey, featuring interactive timelines, logistics tracking, and an AI travel assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
